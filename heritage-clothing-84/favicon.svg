@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0f0c08"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#c9a24a" stroke-width="1.6"/>
+  <text x="32" y="44" text-anchor="middle" font-family="Baskerville, Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" font-style="italic" fill="#ecd49b">H</text>
+</svg>

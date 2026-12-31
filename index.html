@@ -17,5 +17,37 @@ h1{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;margin:16px 0 12px;letter
 <div id="grid" class="grid"><div class="empty">Loading concept sites…</div></div>
 <div class="foot">Prepared by Abrantyie Digital · Ghana · Concept previews pending business approval.</div></main>
 <script>
-fetch('sites.json').then(r=>r.json()).then(d=>{const g=document.getElementById('grid');const sites=d.sites||[];if(!sites.length){g.innerHTML='<div class="empty">The first concept sites are being built. Links will appear here soon.</div>';return;}g.innerHTML=sites.map(s=>`<a class="card" href="${s.slug}/"><span class="tag">${s.category||'Business'}</span><h3>${s.name}</h3><p>${s.location||'Ghana'} · View concept site</p></a>`).join('');}).catch(()=>{document.getElementById('grid').innerHTML='<div class="empty">Concept list is being updated. Check back shortly.</div>';});
+fetch('sites.json', {cache:'no-store'}).then(function(r){ return r.json(); }).then(function(d){
+  var g = document.getElementById('grid');
+  var sites = (d && d.sites) || [];
+  g.replaceChildren();
+  if (!sites.length) {
+    var empty = document.createElement('div');
+    empty.className = 'empty';
+    empty.textContent = 'The first concept sites are being built. Links will appear here soon.';
+    g.appendChild(empty);
+    return;
+  }
+  sites.forEach(function(s){
+    var a = document.createElement('a');
+    a.className = 'card';
+    a.href = encodeURIComponent(s.slug) + '/';
+    var tag = document.createElement('span');
+    tag.className = 'tag';
+    tag.textContent = s.category || 'Business';
+    var h = document.createElement('h3');
+    h.textContent = s.name || s.slug;
+    var p = document.createElement('p');
+    p.textContent = (s.location || 'Ghana') + ' · View concept site';
+    a.appendChild(tag); a.appendChild(h); a.appendChild(p);
+    g.appendChild(a);
+  });
+}).catch(function(){
+  var g = document.getElementById('grid');
+  g.replaceChildren();
+  var empty = document.createElement('div');
+  empty.className = 'empty';
+  empty.textContent = 'Concept list is being updated. Check back shortly.';
+  g.appendChild(empty);
+});
 </script></body></html>

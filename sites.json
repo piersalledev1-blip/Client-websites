@@ -8,6 +8,14 @@
       "location": "Accra, Greater Accra",
       "url": "https://piersalledev1-blip.github.io/Client-websites/fd-fashion-house/",
       "concept_preview": true
+    },
+    {
+      "slug": "goldies-elegant-apparel",
+      "name": "Goldie's Elegant Apparel",
+      "category": "Fashion designer",
+      "location": "Dansoman, Accra",
+      "url": "https://piersalledev1-blip.github.io/Client-websites/goldies-elegant-apparel/",
+      "concept_preview": true
     }
   ]
 }

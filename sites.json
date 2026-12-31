@@ -1,4 +1,13 @@
 {
   "updated": "2026-12-31",
-  "sites": []
+  "sites": [
+    {
+      "slug": "fd-fashion-house",
+      "name": "FD Fashion House",
+      "category": "Fashion designer",
+      "location": "Accra, Greater Accra",
+      "url": "https://piersalledev1-blip.github.io/Client-websites/fd-fashion-house/",
+      "concept_preview": true
+    }
+  ]
 }

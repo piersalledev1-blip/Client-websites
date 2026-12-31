@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Abrantyie Digital — Website Concepts</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0a101b;color:#e9eff8;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:56px 24px 80px}.top{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+.mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#2f7df6,#7bd3ff);display:flex;align-items:center;justify-content:center;font-weight:800;color:#08111f}
+.brand{font-weight:700;letter-spacing:.01em}.tag{display:inline-block;border:1px solid #23405f;color:#8ec8ff;font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+h1{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;margin:16px 0 12px;letter-spacing:-.02em}.lead{color:#9fb2c9;max-width:640px;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}.card{display:block;text-decoration:none;color:inherit;background:#0f1a2b;border:1px solid #1e3350;border-radius:16px;padding:20px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:#3b76b8;transform:translateY(-2px)}.card h3{margin:10px 0 4px;font-size:1.05rem}.card p{margin:0;color:#8fa5bf;font-size:.9rem}.empty{background:#0f1a2b;border:1px dashed #28415f;border-radius:16px;padding:26px;color:#9fb2c9}
+.foot{margin-top:40px;color:#6f849e;font-size:.82rem;border-top:1px solid #17283d;padding-top:18px}
+</style></head>
+<body><main class="wrap"><header class="top"><div class="mark">A</div><div class="brand">Abrantyie Digital</div></header>
+<span class="tag">Concept previews</span><h1>Websites built for Ghana businesses</h1>
+<p class="lead">A shortlist of concept websites prepared by Abrantyie Digital. Each is a preview made for the business named on it, not yet its official website.</p>
+<div id="grid" class="grid"><div class="empty">Loading concept sites…</div></div>
+<div class="foot">Prepared by Abrantyie Digital · Ghana · Concept previews pending business approval.</div></main>
+<script>
+fetch('sites.json').then(r=>r.json()).then(d=>{const g=document.getElementById('grid');const sites=d.sites||[];if(!sites.length){g.innerHTML='<div class="empty">The first concept sites are being built. Links will appear here soon.</div>';return;}g.innerHTML=sites.map(s=>`<a class="card" href="${s.slug}/"><span class="tag">${s.category||'Business'}</span><h3>${s.name}</h3><p>${s.location||'Ghana'} · View concept site</p></a>`).join('');}).catch(()=>{document.getElementById('grid').innerHTML='<div class="empty">Concept list is being updated. Check back shortly.</div>';});
+</script></body></html>

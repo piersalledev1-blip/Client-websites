@@ -40,6 +40,14 @@
       "location": "Accra, Greater Accra",
       "url": "https://piersalledev1-blip.github.io/Client-websites/justjayz-couture/",
       "concept_preview": true
+    },
+    {
+      "slug": "treehouse-restaurant",
+      "name": "Treehouse Restaurant",
+      "category": "Fine dining restaurant",
+      "location": "Nyaniba, Accra",
+      "url": "https://piersalledev1-blip.github.io/Client-websites/treehouse-restaurant/",
+      "concept_preview": true
     }
   ]
 }

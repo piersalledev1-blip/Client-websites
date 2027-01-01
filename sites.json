@@ -48,6 +48,14 @@
       "location": "Nyaniba, Accra",
       "url": "https://piersalledev1-blip.github.io/Client-websites/treehouse-restaurant/",
       "concept_preview": true
+    },
+    {
+      "slug": "the-saffron-saga-multi-cuisine",
+      "name": "The Saffron Saga Multi Cuisine",
+      "category": "Restaurant",
+      "location": "Osu Klottey, Accra",
+      "url": "https://piersalledev1-blip.github.io/Client-websites/the-saffron-saga-multi-cuisine/",
+      "concept_preview": true
     }
   ]
 }

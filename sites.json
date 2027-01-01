@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "sites": [
     {
       "slug": "fd-fashion-house",
@@ -31,6 +31,14 @@
       "category": "Fashion designer",
       "location": "Accra, Greater Accra",
       "url": "https://piersalledev1-blip.github.io/Client-websites/the-lib-klodin/",
+      "concept_preview": true
+    },
+    {
+      "slug": "justjayz-couture",
+      "name": "JustJayz Couture",
+      "category": "Fashion designer",
+      "location": "Accra, Greater Accra",
+      "url": "https://piersalledev1-blip.github.io/Client-websites/justjayz-couture/",
       "concept_preview": true
     }
   ]

@@ -80,6 +80,14 @@
       "location": "Teshie, Accra",
       "url": "https://piersalledev1-blip.github.io/Client-websites/afariwa-styles/",
       "concept_preview": true
+    },
+    {
+      "slug": "rosie-the-glam-factory",
+      "name": "Rosie The Glam Factory",
+      "category": "Beauty salon",
+      "location": "East Legon, Accra",
+      "url": "https://piersalledev1-blip.github.io/Client-websites/rosie-the-glam-factory/",
+      "concept_preview": true
     }
   ]
 }

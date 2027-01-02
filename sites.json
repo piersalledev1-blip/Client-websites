@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "sites": [
     {
       "slug": "fd-fashion-house",
@@ -55,6 +55,14 @@
       "category": "Restaurant",
       "location": "Osu Klottey, Accra",
       "url": "https://piersalledev1-blip.github.io/Client-websites/the-saffron-saga-multi-cuisine/",
+      "concept_preview": true
+    },
+    {
+      "slug": "le-magellan-restaurant",
+      "name": "Le Magellan Restaurant",
+      "category": "Restaurant",
+      "location": "Accra, Greater Accra",
+      "url": "https://piersalledev1-blip.github.io/Client-websites/le-magellan-restaurant/",
       "concept_preview": true
     }
   ]

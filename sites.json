@@ -64,6 +64,14 @@
       "location": "Accra, Greater Accra",
       "url": "https://piersalledev1-blip.github.io/Client-websites/le-magellan-restaurant/",
       "concept_preview": true
+    },
+    {
+      "slug": "city-meals-ghana",
+      "name": "City Meals Ghana",
+      "category": "Caterer",
+      "location": "McCarthy Hill, Accra",
+      "url": "https://piersalledev1-blip.github.io/Client-websites/city-meals-ghana/",
+      "concept_preview": true
     }
   ]
 }

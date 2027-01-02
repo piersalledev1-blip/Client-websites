@@ -72,6 +72,14 @@
       "location": "McCarthy Hill, Accra",
       "url": "https://piersalledev1-blip.github.io/Client-websites/city-meals-ghana/",
       "concept_preview": true
+    },
+    {
+      "slug": "afariwa-styles",
+      "name": "Afariwa Styles (Fashion)",
+      "category": "Clothing store",
+      "location": "Teshie, Accra",
+      "url": "https://piersalledev1-blip.github.io/Client-websites/afariwa-styles/",
+      "concept_preview": true
     }
   ]
 }
